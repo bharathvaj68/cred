@@ -72,3 +72,6 @@ src/
 ├── App.jsx                          # Structural section layout stacking
 ├── index.css                        # Tailwind directives, custom font-face mappings & plugins
 └── main.jsx                         # Application DOM mounting sequence
+
+---
+## Live Link - https://cred-clone01.netlify.app/
