@@ -53,6 +53,14 @@ A premium, high-fidelity frontend replication of the CRED landing page built usi
 
 ---
 
+
+## Live Link
+
+##**Link Link- https://cred-clone01.netlify.app/
+
+
+---
+
 ## Project Directory Blueprint
 
 ```text
@@ -73,8 +81,3 @@ src/
 ├── index.css                        # Tailwind directives, custom font-face mappings & plugins
 └── main.jsx                         # Application DOM mounting sequence
 
----
-
-## Live Link
-
-##**Link Link- https://cred-clone01.netlify.app/
