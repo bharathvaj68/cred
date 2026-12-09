@@ -56,7 +56,7 @@ A premium, high-fidelity frontend replication of the CRED landing page built usi
 
 ## Live Link
 
-##**Link Link- https://cred-clone01.netlify.app/
+https://cred-clone01.netlify.app/
 
 
 ---
